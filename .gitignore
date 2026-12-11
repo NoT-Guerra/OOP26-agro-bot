@@ -11,9 +11,8 @@
 .mtj.tmp/
 
 # Package Files #
-# Except the root jar we explicitly generate
+# The playable jar is published on GitHub Releases, not committed
 *.jar
-!/agro-bot.jar
 !gradle/wrapper/gradle-wrapper.jar
 *.war
 *.nar
