@@ -1,8 +1,12 @@
 # Agro-Bot
 
+[![CI](https://github.com/NoT-Guerra/OOP26-agro-bot/actions/workflows/ci.yml/badge.svg)](https://github.com/NoT-Guerra/OOP26-agro-bot/actions/workflows/ci.yml)
+
 A 2D top-down farm management game written in Java, developed as the team project for the Object-Oriented Programming course at the University of Bologna (Cesena campus, 2026).
 
 The player flies an agricultural drone over a futuristic farm to plow, sow, water and harvest crops, then sells the harvest to make a profit. Every action drains the drone's **battery**, watering empties its **water tank**, and both have to be refilled (the battery at the hangar, the water at the well, for a fee). The challenge is balancing crop planning against logistics and money.
+
+![Agro-Bot gameplay: buying seeds at the market, refilling water at the well, then plowing, planting and watering](docs/gameplay.gif)
 
 ## Features
 
@@ -47,6 +51,16 @@ The `GameLoop` runs **two separate threads**, one for game logic and one for ren
 
 ## Getting started
 
+### Download
+
+The ready-to-play JAR is attached to every [GitHub Release](https://github.com/NoT-Guerra/OOP26-agro-bot/releases/latest). Download `agro-bot.jar` and run it with Java 21 or newer:
+
+```bash
+java -jar agro-bot.jar
+```
+
+### Build from source
+
 Requires JDK 21 (Gradle's toolchain support can download it for you).
 
 ```bash
@@ -63,7 +77,12 @@ java -jar agro-bot.jar
 
 On Windows use `gradlew.bat` instead of `./gradlew`.
 
-A prebuilt `agro-bot.jar` is included in the repository, and `report.pdf` contains the full project report (in Italian): analysis, design and development process.
+`report.pdf` contains the full project report (in Italian): analysis, design and development process.
+
+## Continuous integration and releases
+
+- **CI** (`.github/workflows/ci.yml`): every push and pull request compiles the project and runs the JUnit test suite on JDK 21.
+- **Release** (`.github/workflows/release.yml`): pushing a version tag such as `v1.0.0` builds the fat JAR and publishes it as `agro-bot.jar` on a new GitHub Release.
 
 ## Authors
 
