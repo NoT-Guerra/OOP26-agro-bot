@@ -6,6 +6,8 @@ A 2D top-down farm management game written in Java, developed as the team projec
 
 The player flies an agricultural drone over a futuristic farm to plow, sow, water and harvest crops, then sells the harvest to make a profit. Every action drains the drone's **battery**, watering empties its **water tank**, and both have to be refilled (the battery at the hangar, the water at the well, for a fee). The challenge is balancing crop planning against logistics and money.
 
+![Agro-Bot gameplay: buying seeds at the market, refilling water at the well, then plowing, planting and watering](docs/gameplay.gif)
+
 ## Features
 
 - Grid-based farm with soil states (unplowed, plowed, watered) and dedicated tiles: hangar, well and market.
